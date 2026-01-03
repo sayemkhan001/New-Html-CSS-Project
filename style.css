@@ -1,0 +1,76 @@
+body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: aliceblue;
+       padding: 350px;
+       background-size: cover;
+}
+  
+.fb{
+
+   color: blue;
+}
+
+
+ .user{
+
+   width: 290px;
+   height: 35px;
+   align-self: first baseline;
+   justify-content: space-between;
+   border-radius: 6px;
+
+ }
+
+ .pass{
+  
+  width: 290px;
+  height: 35px;
+  border-radius: 6px;
+  align-self: center;
+  justify-content: space-between;
+
+ }
+ .button{
+  
+width: 290px;
+height: 35px;
+border-radius: 6px;
+color: black;
+background-color: blue;
+justify-items: center;
+justify-content: space-between;
+
+ }
+
+ .login{
+
+  padding: 38px;
+ background-color: antiquewhite;
+  justify-content: space-between;
+
+
+ }
+
+ .forget{
+  color: blue;
+  text-align: center;
+
+ }
+     .h2{
+      color: blue;
+      text-align: left;
+      font-size: 5vh;
+     }
+
+      .passage{
+
+        color: black;
+        text-align: left;
+        font-size: 4vh;
+      }
+
+
+
+
